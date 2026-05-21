@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "generator",
+    "structs",
+]
+resolver = "3"
