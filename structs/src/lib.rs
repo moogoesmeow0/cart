@@ -7,10 +7,10 @@ pub struct Cart {
     pub cart_rot: Rotation2<f64>,
 }
 
-#[derive(Debug, Serialize)]
+#[derive(Debug, Serialize, Deserialize)]
 pub struct Record {
     pub cart_pos: (f64, f64),
-    ///radians
+    /// radians
     pub cart_rot: f64,
     pub distance: f64,
 }
