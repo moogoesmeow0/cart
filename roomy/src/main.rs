@@ -7,6 +7,8 @@ use structs::*;
 
 const POINT_WEIGHT: f64 = 0.1;
 
+mod mapping;
+
 fn main() -> Result<()> {
     let mut reader = ReaderBuilder::new()
         .has_headers(false)
