@@ -7,5 +7,7 @@ edition = "2024"
 anyhow = "1.0.102"
 csv = "1.4.0"
 nalgebra = "0.34.2"
+rplidar_drv_rs = "0.7.0"
 serde = { version = "1.0.228", features = ["derive"] }
+serialport = "4.9.0"
 structs = {path = "../structs"}
