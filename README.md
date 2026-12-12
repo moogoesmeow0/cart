@@ -1,1 +1,1 @@
-= SLAM for a simple cart with a lidar
+# SLAM for a simple cart with a lidar
